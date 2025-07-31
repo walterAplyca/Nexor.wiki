@@ -22,4 +22,6 @@ Escalar modularmente la inteligencia mediante herramientas ("tools") configurabl
 
 ## Backend
 
+[Ver detalle backend NestJS](https://github.com/walterAplyca/Nexor/wiki/Backend-NestJS)
+
 ## Frontend
