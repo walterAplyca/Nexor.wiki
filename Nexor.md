@@ -18,7 +18,7 @@ Escalar modularmente la inteligencia mediante herramientas ("tools") configurabl
 
 ## Arquitectura y herramientas usadas
 
-[Ver detalle Arquitectura y herramientas](https://github.com/walterAplyca/Nexor/wiki/Arquitecturayherramientas)
+[Ver detalle Arquitectura y herramientas](https://github.com/walterAplyca/Nexor/wiki/Arquitectura-y-herramientas)
 
 ## Backend
 
