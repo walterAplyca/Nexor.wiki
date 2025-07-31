@@ -25,3 +25,8 @@ Escalar modularmente la inteligencia mediante herramientas ("tools") configurabl
 [Ver detalle backend NestJS](https://github.com/walterAplyca/Nexor/wiki/Backend-NestJS)
 
 ## Frontend
+To do
+
+## Buenas prácticas
+[Ver detalle buenas prácticas](https://github.com/walterAplyca/Nexor/wiki/Buenas-practicas)
+
