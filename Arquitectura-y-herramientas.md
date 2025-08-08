@@ -54,4 +54,13 @@ Pinecone actúa como el motor de recuperación semántica:
 - **Next.js** se utiliza como base para la aplicación web que interactúa con el usuario.
 - Su lado **backend (API Routes)** permite incorporar la lógica del **MCP Client**, que se comunica con el MCP Server para seleccionar y ejecutar tools automáticamente.
 
+## RAG
+
+Agregar página
+
+## MCP
+### MCP SERVER
+Agregar página
+### MCP Client
+Agregar página
 
