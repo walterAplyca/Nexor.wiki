@@ -30,6 +30,9 @@ Escalar modularmente la inteligencia mediante herramientas ("tools") configurabl
 ## Frontend
 To do
 
+## Retos y lecciones aprendidas
+[Ver detalle retos y lecciones](https://github.com/walterAplyca/Nexor/wiki/Retos-lecciones)
+
 ## Buenas prácticas
 [Ver detalle buenas prácticas](https://github.com/walterAplyca/Nexor/wiki/Buenas-practicas)
 
