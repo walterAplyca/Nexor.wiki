@@ -50,9 +50,9 @@ Funciona como un "traductor" que:
 ### Ejemplo Simple
 
 Cuando el LLM dice "voy a buscar en tu base de datos", el MCP Client es quien realmente:
-1. Se conecta al servidor de base de datos
-2. Envía la consulta
-3. Recibe los resultados
+1. El LLM indica que tool debe ser utilizada 
+2. Hace la solicitud al MCP Server con los datos generados por el LLM
+3. Recibe los resultados del MCP Server
 4. Se los pasa al LLM para que te los muestre
 
 ### En Resumen
