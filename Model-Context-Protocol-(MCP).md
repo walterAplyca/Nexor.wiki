@@ -1,4 +1,4 @@
-## MCP (Model Context Protocol)
+## Descripción general
 
 **[MCP](https://modelcontextprotocol.io/docs/getting-started/intro) es un protocolo estandarizado basado en [JSON-RPC](https://www.jsonrpc.org/specification) que permite a los modelos de lenguaje (LLMs) conectarse de forma segura con fuentes de datos externas y herramientas.**
 
