@@ -59,7 +59,7 @@ Pinecone actúa como el motor de recuperación semántica:
 [Ver detalle RAG](https://github.com/walterAplyca/Nexor/wiki/RAG)
 
 ## MCP
-[Ver detalle MCP](https://github.com/walterAplyca/Nexor/wiki/mcp)
+[Ver detalle MCP](https://github.com/walterAplyca/Nexor/wiki/Model-Context-Protocol-(MCP))
 ### MCP SERVER
 [Ver detalle MCP Server](https://github.com/walterAplyca/Nexor/wiki/MCP-Server)
 ### MCP Client
