@@ -39,7 +39,7 @@ El MCP Server es el "ejecutor" que hace el trabajo real - conecta con tus sistem
 
 ## MCP Client
 
-**Un MCP Client es el componente que permite a los modelos de IA (como Claude) conectarse y usar herramientas externas a través del protocolo MCP.**
+**Un MCP Client es el componente que permite a los modelos de IA conectarse y usar herramientas externas a través del protocolo MCP.**
 
 Funciona como un "traductor" que:
 - Toma las solicitudes del modelo de IA ("necesito consultar la base de datos")
@@ -49,11 +49,11 @@ Funciona como un "traductor" que:
 
 ### Ejemplo Simple
 
-Cuando Claude dice "voy a buscar en tu base de datos", el MCP Client es quien realmente:
+Cuando el LLM dice "voy a buscar en tu base de datos", el MCP Client es quien realmente:
 1. Se conecta al servidor de base de datos
 2. Envía la consulta
 3. Recibe los resultados
-4. Se los pasa a Claude para que te los muestre
+4. Se los pasa al LLM para que te los muestre
 
 ### En Resumen
 
