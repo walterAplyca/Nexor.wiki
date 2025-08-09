@@ -2,7 +2,7 @@
 
 **MCP es un protocolo estandarizado basado en JSON-RPC que permite a los modelos de lenguaje (LLMs) conectarse de forma segura con fuentes de datos externas y herramientas.**
 
-Utiliza JSON-RPC como capa de comunicación para establecer un formato uniforme de mensajes entre clientes (típicamente plataformas de IA) y servidores que exponen capacidades específicas. A través de métodos predefinidos como `tools/list` y `tools/call`, MCP permite que los LLMs descubran y utilicen dinámicamente herramientas disponibles sin necesidad de configuración previa, mientras que la plataforma de IA se encarga de traducir las intenciones del modelo al formato JSON-RPC correspondiente.
+Utiliza JSON-RPC como capa de comunicación para establecer un formato uniforme de mensajes entre clientes (típicamente plataformas de IA) y servidores que exponen capacidades específicas. A través de métodos predefinidos como `tools/list` y `tools/call`, MCP permite que los LLMs descubran y utilicen dinámicamente herramientas disponibles sin necesidad de configuración previa, mientras que la plataforma de IA se encarga de traducir las intenciones del modelo al formato [JSON-RPC](https://modelcontextprotocol.io/specification/2025-06-18/basic/index#responses) correspondiente.
 
 ## Elementos Clave
 
