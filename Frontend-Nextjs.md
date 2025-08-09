@@ -27,7 +27,7 @@ Este proyecto implementa un sistema de chat conversacional que integra un modelo
 - [**OpenAI SDK**:](https://github.com/openai/openai-node) Librería oficial para la integración con los modelos de OpenAI, facilitando la comunicación segura y eficiente con el LLM
 
 ### Protocolos
-- [**Model Context Protocol (MCP)**:](https://github.com/walterAplyca/Nexor/wiki/Model-Context-Protocol-(MCP)) Para la extensión de capacidades del modelo
+- [**Model Context Protocol (MCP)**:](https://github.com/walterAplyca/Nexor/wiki/Model-Context-Protocol-MCP) Para la extensión de capacidades del modelo
 
 ## Conclusión
 
