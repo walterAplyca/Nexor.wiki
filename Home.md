@@ -17,7 +17,7 @@ Para lograr una integración dinámica y modular, el sistema hace uso de una arq
 Escalar modularmente la inteligencia mediante herramientas ("tools") configurables
 
 ## Casos de uso
-[Ver detalle Casos de uso](https://github.com/walterAplyca/Nexor/wiki/casos-uso)
+[Ver detalle Casos de uso](https://github.com/walterAplyca/Nexor/wiki/Casos-de-uso)
 
 ## Arquitectura y herramientas usadas
 
