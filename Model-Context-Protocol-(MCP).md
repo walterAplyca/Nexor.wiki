@@ -17,8 +17,6 @@ En esencia, MCP es la "capa de integración estándar" entre los LLMs y el mundo
 
 ## MCP Server
 
-### Definición
-
 **Un MCP Server es el programa que expone herramientas y datos para que los modelos de IA puedan usarlos a través del protocolo MCP.**
 
 Funciona como un "proveedor de servicios" que:
@@ -40,8 +38,6 @@ Si tienes una base de datos de productos, el MCP Server sería quien:
 El MCP Server es el "ejecutor" que hace el trabajo real - conecta con tus sistemas, ejecuta las acciones y devuelve los resultados. Es como un asistente especializado que sabe hacer tareas específicas y las pone a disposición de los modelos de IA.
 
 ## MCP Client
-
-### Definición
 
 **Un MCP Client es el componente que permite a los modelos de IA (como Claude) conectarse y usar herramientas externas a través del protocolo MCP.**
 
