@@ -56,11 +56,11 @@ Pinecone actúa como el motor de recuperación semántica:
 
 ## RAG
 
-Agregar página
+[Ver detalle RAG](https://github.com/walterAplyca/Nexor/wiki/RAG)
 
 ## MCP
 ### MCP SERVER
-Agregar página
+[Ver detalle MCP Server](https://github.com/walterAplyca/Nexor/wiki/MCP-Server)
 ### MCP Client
 Agregar página
 
