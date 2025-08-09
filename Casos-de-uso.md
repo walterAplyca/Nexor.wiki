@@ -38,3 +38,11 @@ El sistema expone y consume herramientas mediante MCP, permitiendo:
  * Que un MCP Client invoque estas herramientas vía HTTP o chat, manteniendo la lógica desacoplada.
  * Flexibilidad para integrar la IA con otras aplicaciones, flujos de trabajo y chatbots.
 
+## Generación automatizada de cotizaciones
+A partir de un historial de cotizaciones almacenadas en Google Drive, el sistema puede:
+ * Buscar cotizaciones anteriores similares.
+ * Extraer productos, precios y marcas.
+ * Generar un nuevo documento de cotización en formato Word o PDF siguiendo un patrón predefinido.
+ * Entregarlo listo para enviar al cliente
+
+
