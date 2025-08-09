@@ -6,15 +6,6 @@ La solución implementa un enfoque basado en RAG (Retrieval-Augmented Generation
 
 Para lograr una integración dinámica y modular, el sistema hace uso de una arquitectura con MCP (Multi-Component Prompting), tanto en su variante MCP Server, que centraliza el acceso a servicios externos como Google Drive y bases de conocimiento, como en el MCP Client, que permite gestionar flujos conversacionales e interacción con usuarios desde distintas interfaces.
 
-### La solución permite 
-
-* Consultar documentos mediante lenguaje natural (chat)
-
-* Acceder a múltiples archivos como contexto simultáneo
-
-* Generar nuevos informes y almacenarlos automáticamente en Google Drive
-
-Escalar modularmente la inteligencia mediante herramientas ("tools") configurables
 
 ## Casos de uso
 [Ver detalle Casos de uso](https://github.com/walterAplyca/Nexor/wiki/Casos-de-uso)
