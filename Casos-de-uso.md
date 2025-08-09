@@ -45,4 +45,12 @@ A partir de un historial de cotizaciones almacenadas en Google Drive, el sistema
  * Generar un nuevo documento de cotización en formato Word o PDF siguiendo un patrón predefinido.
  * Entregarlo listo para enviar al cliente
 
+## Reportes y análisis desde chat o API
+El usuario puede solicitar, por ejemplo:
+ * “Muéstrame todas las incidencias reportadas este mes”.
+ * “Genera un resumen comparando los últimos 3 reportes financieros”.
+ * “Crea un informe de seguimiento de proyectos”.
+ * El sistema extrae los datos necesarios desde Google Drive, aplica búsqueda semántica y genera el documento solicitado.
+
+
 
