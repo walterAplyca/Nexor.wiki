@@ -8,8 +8,15 @@ La lección aprendida es que, aun sin implementar las librerías nativas, se res
 
 Este resultado constituye un logro del equipo, al haber logrado mantener la esencia de MCP y al mismo tiempo obtener una solución práctica, escalable y alineada con los objetivos del proyecto
 
-## Prompt unificado para el manejo del chat
+## Manejo de contexto conversacional mediante prompt unificado
 
+Durante la implementación del chat en NextJS, se presentó la dificultad de que el backend, al no mantener estado, solo procesaba la última pregunta del usuario. Esto limitaba la experiencia conversacional, reduciéndola a interacciones de una sola pregunta–respuesta.
+
+La solución implementada consistió en un ajuste en el frontend: guardar la última pregunta del usuario y la última respuesta del sistema, y a partir de ellas construir un prompt unificado. Este prompt es procesado por el LLM, quien utiliza ambos elementos para generar un nuevo contexto antes de responder.
+
+Aunque no se maneja el historial completo de la conversación, esta técnica permite mantener un contexto suficiente y coherente, logrando que las respuestas del sistema sean más relevantes y alineadas con la interacción previa.
+
+La lección aprendida es que, con estrategias como el prompt unificado, es posible superar las limitaciones de un backend sin estado y mantener una experiencia conversacional fluida, lo que representa un avance significativo en la calidad del chat y la satisfacción del usuario.
 ## Implementación de LangChain en el RAG
 
 ## Mejora del contexto para las respuestas de las tools
