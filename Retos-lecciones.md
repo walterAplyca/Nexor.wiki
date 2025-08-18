@@ -39,4 +39,25 @@ Se incorporó una lógica de agrupamiento por fileId (identificador de documento
 **Resultado:**
 La búsqueda ahora recupera múltiples chunks del mismo documento, manteniendo el contexto completo y evitando la mezcla de información entre archivos. Esto mejora significativamente la calidad de las respuestas generadas, especialmente en casos donde la consulta depende de la estructura o narrativa de un solo documento.
 
+## Mejora en la generación de documentos Word desde NestJS
+
+Anteriormente, el sistema requería un objeto DocumentContent con múltiples campos estructurados (como generalDescription, tasks, activities, etc.) para generar un archivo Word. Aunque funcional, este enfoque limitaba la flexibilidad y fidelidad del contenido, ya que el documento debía construirse a partir de datos fragmentados y no reflejaba con precisión el formato original que los usuarios proporcionaban.
+
+Ahora, el campo content acepta directamente un string en formato Markdown, lo que permite:
+
+Mantener el formato original del contenido (encabezados, listas, negritas, etc.).
+Evitar la necesidad de descomponer el contenido en múltiples campos.
+Mejorar la fidelidad del documento generado respecto al texto fuente.
+
+Se integraron las siguientes herramientas:
+
+marked: para convertir Markdown a HTML.
+html-to-docx: para convertir HTML a un archivo Word (.docx).
+Este flujo permite transformar el contenido Markdown en un documento Word que se sube automáticamente a Google Drive, manteniendo el formato original del texto.
+
+**Beneficios**
+Mayor flexibilidad: se puede usar cualquier estructura Markdown sin modificar el backend.
+Menor acoplamiento: el frontend puede enviar contenido libre sin preocuparse por la estructura del JSON.
+Mejor experiencia de usuario: el documento generado es más fiel al texto que el usuario proporciona.
+
 
