@@ -18,7 +18,7 @@ Aunque no se maneja el historial completo de la conversación, esta técnica per
 
 La lección aprendida es que, con estrategias como el prompt unificado, es posible superar las limitaciones de un backend sin estado y mantener una experiencia conversacional fluida, lo que representa un avance significativo en la calidad del chat y la satisfacción del usuario.
 
-## Uso de librerías especializadas para embeddings con solapamiento en RAG
+## Uso de librerías especializadas para embeddings con solapamiento en sistema RAG
 
 En las primeras etapas del proyecto se implementaron funciones propias desde cero para la creación, inserción y consulta de embeddings en la base de datos. Aunque esta aproximación cumplía su propósito, el código resultaba más extenso, difícil de mantener y no contemplaba técnicas avanzadas como el solapamiento de fragmentos de texto, lo que limitaba la calidad de las búsquedas semánticas.
 
@@ -26,5 +26,17 @@ Posteriormente, se integraron las librerías de LangChain, utilizando componente
 
 La lección aprendida es que el uso de librerías especializadas no solo reduce la complejidad y el volumen de código propio, sino que también mejora la precisión de las búsquedas y la eficiencia en el procesamiento de información. Esta transición representó un avance importante al aprovechar buenas prácticas ya consolidadas en la comunidad.
 
-## 
+## Mejora en la precisión de búsqueda mediante agrupamiento por documento
+**Antes:**
+El sistema realizaba búsquedas vectoriales en Pinecone y recuperaba los top K chunks más similares a la consulta, sin distinguir de qué documento provenían. Esto causaba que los resultados mezclaran información de múltiples documentos, lo que afectaba la coherencia y el contexto de las respuestas, especialmente cuando se necesitaba mantener la narrativa o estructura de un solo archivo.
+
+**Problema:**
+Aunque aumentar el número de chunks recuperados mejoraba el contexto, también aumentaba el riesgo de incluir fragmentos irrelevantes de otros documentos. Por otro lado, limitar el número de chunks mejoraba la precisión pero sacrificaba el contexto necesario para respuestas completas.
+
+**Implementación:**
+Se incorporó una lógica de agrupamiento por fileId (identificador de documento) en los resultados de búsqueda. Cada chunk ahora incluye metadatos con su fileId, y los resultados se agrupan por este campo. Luego, se selecciona el grupo de chunks más relevante en conjunto, usando la suma de los score de similitud como criterio.
+
+**Resultado:**
+La búsqueda ahora recupera múltiples chunks del mismo documento, manteniendo el contexto completo y evitando la mezcla de información entre archivos. Esto mejora significativamente la calidad de las respuestas generadas, especialmente en casos donde la consulta depende de la estructura o narrativa de un solo documento.
+
 
