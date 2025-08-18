@@ -17,9 +17,14 @@ La solución implementada consistió en un ajuste en el frontend: guardar la úl
 Aunque no se maneja el historial completo de la conversación, esta técnica permite mantener un contexto suficiente y coherente, logrando que las respuestas del sistema sean más relevantes y alineadas con la interacción previa.
 
 La lección aprendida es que, con estrategias como el prompt unificado, es posible superar las limitaciones de un backend sin estado y mantener una experiencia conversacional fluida, lo que representa un avance significativo en la calidad del chat y la satisfacción del usuario.
-## Implementación de LangChain en el RAG
 
-## Mejora del contexto para las respuestas de las tools
+## Uso de librerías especializadas para embeddings con solapamiento en RAG
+
+En las primeras etapas del proyecto se implementaron funciones propias desde cero para la creación, inserción y consulta de embeddings en la base de datos. Aunque esta aproximación cumplía su propósito, el código resultaba más extenso, difícil de mantener y no contemplaba técnicas avanzadas como el solapamiento de fragmentos de texto, lo que limitaba la calidad de las búsquedas semánticas.
+
+Posteriormente, se integraron las librerías de LangChain, utilizando componentes como RecursiveCharacterTextSplitter, OpenAIEmbeddings y PineconeStore, lo que permitió incorporar solapamiento en la generación de embeddings y optimizar tanto la inserción como la consulta de datos.
+
+La lección aprendida es que el uso de librerías especializadas no solo reduce la complejidad y el volumen de código propio, sino que también mejora la precisión de las búsquedas y la eficiencia en el procesamiento de información. Esta transición representó un avance importante al aprovechar buenas prácticas ya consolidadas en la comunidad.
 
 ## 
 
