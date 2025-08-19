@@ -36,6 +36,14 @@ Aunque aumentar el número de chunks recuperados mejoraba el contexto, también 
 **Implementación:**
 Se incorporó una lógica de agrupamiento por fileId (identificador de documento) en los resultados de búsqueda. Cada chunk ahora incluye metadatos con su fileId, y los resultados se agrupan por este campo. Luego, se selecciona el grupo de chunks más relevante en conjunto, usando la suma de los score de similitud como criterio.
 
+Ventajas de Cosine Similarity
+Ideal para texto y NLP: Los embeddings generados por modelos como OpenAI, Cohere, etc., están diseñados para capturar significado, no magnitud. Cosine ignora la magnitud y se enfoca en la dirección semántica.
+Robusto ante variaciones de escala: Si dos textos tienen diferente longitud o densidad de información, Cosine sigue funcionando bien.
+Muy usado en semántica: Es la métrica más común en sistemas de búsqueda semántica, recomendadores y clasificación de texto.
+
+<img width="850" height="450" alt="image" src="https://github.com/user-attachments/assets/357cb20e-1515-4c28-9a34-6ab97208532a" />
+
+
 **Resultado:**
 La búsqueda ahora recupera múltiples chunks del mismo documento, manteniendo el contexto completo y evitando la mezcla de información entre archivos. Esto mejora significativamente la calidad de las respuestas generadas, especialmente en casos donde la consulta depende de la estructura o narrativa de un solo documento.
 
