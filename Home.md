@@ -1,5 +1,6 @@
+<p align="center">
 <img width="601" height="167" alt="nexor" src="https://github.com/user-attachments/assets/db8418a3-7b21-4b5d-a98c-ef01a17d05ab" />
-
+</p>
 ## Descripción
 
 El presente proyecto consiste en el desarrollo de un sistema inteligente que permite crear informes automáticos a partir de documentos Word y PDF almacenados en Google Drive, utilizando capacidades avanzadas de inteligencia artificial.
