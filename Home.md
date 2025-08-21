@@ -20,9 +20,6 @@ Para lograr una integración dinámica y modular, el sistema hace uso de una arq
 
 [Ver detalle backend NestJS](https://github.com/walterAplyca/Nexor/wiki/Backend-NestJS)
 
-## Frontend
-To do
-
 ## Retos y lecciones aprendidas
 [Ver detalle retos y lecciones](https://github.com/walterAplyca/Nexor/wiki/Retos-lecciones)
 
