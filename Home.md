@@ -16,6 +16,9 @@ Para lograr una integración dinámica y modular, el sistema hace uso de una arq
 
 [Ver detalle Arquitectura y herramientas](https://github.com/walterAplyca/Nexor/wiki/Arquitectura-y-herramientas)
 
+## Frontend
+[Ver detalle Frontend NextJS](https://github.com/walterAplyca/Nexor/wiki/Frontend-Nextjs)
+
 ## Backend
 
 [Ver detalle backend NestJS](https://github.com/walterAplyca/Nexor/wiki/Backend-NestJS)
